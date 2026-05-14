@@ -1,4 +1,7 @@
 {
   "name": "AgenticHealth",
-  "displayName": "Agentic Health"
+  "displayName": "Agentic Health",
+  "plugins": [
+    "expo-localization"
+  ]
 }
